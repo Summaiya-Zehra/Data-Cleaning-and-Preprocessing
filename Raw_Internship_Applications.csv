@@ -1,0 +1,1021 @@
+Applicant_ID,Age,Gender,Department,Skills,CGPA,Experience_Years,City
+APP1001,24.0,Female,DATA SCIENCE,Power BI,2.99,2,Karachi
+APP1002,21.0,FEMALE,Data Science,Pandas,5.5,3,karachi
+APP1003,28.0,MALE,Computer Science,Data Analysis,2.27,0,Islamabad
+APP1004,25.0,FEMALE,Data Science,Python,3.26,0,Islamabad
+APP1005,22.0,FEMALE,Artificial Intelligence,Data Analysis,2.11,3,karachi
+APP1006,24.0,FEMALE,ai,Data Analysis,3.5,2,Karachi
+APP1007,27.0,Male,computer science,Pandas,2.64,1, Lahore 
+APP1008,20.0,MALE,ai,Machine Learning,2.0,2,Islamabad
+APP1009,24.0,MALE,Artificial Intelligence,Pandas,3.02,1,Islamabad
+APP1010,28.0,female,computer science,python,-1.0,3,hyderabad
+APP1011,28.0,Female,Computer Science,python,2.55,3, Lahore 
+APP1012,25.0,FEMALE,DATA SCIENCE,Excel,3.41,0,karachi
+APP1013,22.0,male,IT,Excel,2.13,1,Karachi
+APP1014,21.0,Female,Artificial Intelligence,Machine Learning,3.68,2,hyderabad
+APP1015,25.0,Female,it,Excel,2.01,3,karachi
+APP1016,25.0,MALE,Artificial Intelligence,python,5.5,2,Hyderabad
+APP1017,20.0,Female,Artificial Intelligence,Data Analysis,3.48,0,Islamabad
+APP1018,23.0,FEMALE,computer science,Pandas,2.63,1,Hyderabad
+APP1019,22.0,FEMALE,AI, SQL ,2.2,1,Islamabad
+APP1020,19.0,Male,Data Science,Power BI,2.72,3,Islamabad
+APP1021,25.0,FEMALE,AI, SQL ,2.54,1,Hyderabad
+APP1022,29.0,FEMALE,Computer Science, SQL ,3.69,3,Hyderabad
+APP1023,23.0,MALE,it,python,2.63,0,karachi
+APP1024,19.0,FEMALE,DATA SCIENCE, SQL ,3.58,1,hyderabad
+APP1025,29.0,Male, AI ,Pandas,3.78,3,hyderabad
+APP1026,22.0,male,Computer Science,Machine Learning,2.87,2,Hyderabad
+APP1027,18.0,MALE, AI ,Python,3.82,3,karachi
+APP1028,29.0,male, AI ,Excel,2.75,1,hyderabad
+APP1029,27.0,MALE,DATA SCIENCE,Python,3.93,0,karachi
+APP1030,23.0,female,ai,Data Analysis,2.18,1,karachi
+APP1031,29.0,Female,AI,Pandas,3.37,1,Islamabad
+APP1032,26.0,female,Artificial Intelligence,Pandas,2.99,3,hyderabad
+APP1033,18.0,FEMALE,IT,Power BI,2.78,2,hyderabad
+APP1034,28.0,male, AI ,Pandas,3.27,1,Islamabad
+APP1035,28.0,FEMALE,it,Excel,3.41,2,Hyderabad
+APP1036,27.0,Female,Computer Science,Pandas,2.01,3,Islamabad
+APP1037,29.0,MALE,ai, SQL ,2.33,2,hyderabad
+APP1038,29.0,Female, AI ,Power BI,3.43,3,hyderabad
+APP1039,20.0,Male,ai,Excel,3.33,0,Hyderabad
+APP1040,29.0,Female,ai,Machine Learning,3.93,2,Islamabad
+APP1041,24.0,Male, AI ,Machine Learning,3.52,2,Karachi
+APP1042,21.0,Female,computer science,Machine Learning,3.9,0,Karachi
+APP1043,26.0,Male,Data Science,Machine Learning,3.41,2,Hyderabad
+APP1044,20.0,male,it, SQL ,2.6,0,Islamabad
+APP1045,22.0,FEMALE,Artificial Intelligence,Pandas,2.21,1,Islamabad
+APP1046,20.0,FEMALE,Artificial Intelligence,Python,3.56,3,karachi
+APP1047,24.0,female,it,Excel,3.29,0,hyderabad
+APP1048,22.0,FEMALE,computer science, SQL ,2.1,2, Lahore 
+APP1049,26.0,MALE,Artificial Intelligence,Machine Learning,2.72,0,Hyderabad
+APP1050,24.0,Female,ai,Data Analysis,3.91,2, Lahore 
+APP1051,19.0,female,DATA SCIENCE,Pandas,3.0,1, Lahore 
+APP1052,21.0,MALE,Computer Science,Python,2.87,0,Hyderabad
+APP1053,26.0,MALE,AI,Data Analysis,2.92,1,Islamabad
+APP1054,150.0,Male,Artificial Intelligence,Power BI,2.42,3,Hyderabad
+APP1055,19.0,FEMALE,it,Data Analysis,2.74,2, Lahore 
+APP1056,27.0,male,DATA SCIENCE,Power BI,2.74,2,hyderabad
+APP1057,26.0,male, AI ,Power BI,2.1,1,hyderabad
+APP1058,27.0,female,Data Science,Machine Learning,3.54,3,hyderabad
+APP1059,22.0,male,it,Power BI,2.83,0,Islamabad
+APP1060,19.0,Female,ai,python,3.64,0,Karachi
+APP1061,21.0,male,Data Science,Excel,,2,Hyderabad
+APP1062,29.0,female,Computer Science,Excel,2.42,1,hyderabad
+APP1063,29.0,male,Computer Science,Machine Learning,3.31,1,Hyderabad
+APP1064,24.0,Female,computer science,python,2.94,0,hyderabad
+APP1065,150.0,Male,IT,Data Analysis,3.76,3,Islamabad
+APP1066,25.0,female,computer science, SQL ,2.43,3,Karachi
+APP1067,20.0,Male,DATA SCIENCE,Data Analysis,3.36,0,Karachi
+APP1068,18.0,Male,Data Science,Pandas,3.22,0,hyderabad
+APP1069,21.0,Male,IT, SQL ,2.59,1,Islamabad
+APP1070,19.0,MALE, AI ,Power BI,2.27,3,karachi
+APP1071,25.0,FEMALE,ai,Python,3.3,0,Hyderabad
+APP1072,21.0,MALE,Data Science, SQL ,3.48,0,Hyderabad
+APP1073,19.0,FEMALE,computer science,Python,2.63,2, Lahore 
+APP1074,23.0,Male,AI,Excel,3.29,0,Islamabad
+APP1075,23.0,female,IT,Python,2.79,0, Lahore 
+APP1076,27.0,FEMALE,IT,Excel,3.43,3,hyderabad
+APP1077,21.0,Female,ai,python,2.4,1, Lahore 
+APP1078,23.0,Female,Artificial Intelligence,python,3.78,3,Karachi
+APP1079,19.0,male,Computer Science,Machine Learning,2.57,1,Hyderabad
+APP1080,27.0,FEMALE,Computer Science,Machine Learning,2.74,2, Lahore 
+APP1081,29.0,female,AI,Power BI,-1.0,0,Karachi
+APP1082,19.0,MALE,DATA SCIENCE, SQL ,2.22,2,Islamabad
+APP1083,,Male,DATA SCIENCE,Power BI,3.03,1, Lahore 
+APP1084,21.0,male, AI ,Excel,2.54,3,hyderabad
+APP1085,25.0,Female,Data Science,Power BI,3.67,3,hyderabad
+APP1086,24.0,MALE,it,Python,2.03,2,hyderabad
+APP1087,29.0,MALE,Artificial Intelligence,Excel,2.76,1,Hyderabad
+APP1088,26.0,Male,computer science,Machine Learning,2.67,2, Lahore 
+APP1089,25.0,FEMALE,it,python,2.04,2,Islamabad
+APP1090,22.0,Female,it,Machine Learning,2.25,0, Lahore 
+APP1091,19.0,female,IT, SQL ,2.83,2,Hyderabad
+APP1092,22.0,MALE,AI,Excel,2.99,0,Karachi
+APP1093,25.0,Male,Computer Science,Excel,2.81,0,Hyderabad
+APP1094,27.0,female, AI ,Python,3.06,3,hyderabad
+APP1095,26.0,FEMALE,DATA SCIENCE, SQL ,3.19,0,Karachi
+APP1096,29.0,Female,AI,python,2.02,0,hyderabad
+APP1097,29.0,FEMALE,IT,Data Analysis,2.93,3,karachi
+APP1098,29.0,MALE,computer science,Excel,3.93,2,Hyderabad
+APP1099,26.0,female, AI ,Excel,3.04,1,Hyderabad
+APP1100,18.0,female,IT,Python,3.36,1,Islamabad
+APP1101,26.0,female,Computer Science,Power BI,2.62,1, Lahore 
+APP1102,24.0,MALE,Computer Science,Pandas,3.55,2,Karachi
+APP1103,26.0,MALE,Computer Science,python,3.55,0,Karachi
+APP1104,25.0,FEMALE,AI,Machine Learning,3.04,1,Islamabad
+APP1105,18.0,male,AI, SQL ,3.95,2,Islamabad
+APP1106,29.0,FEMALE,DATA SCIENCE,Excel,2.25,0, Lahore 
+APP1107,25.0,Female,DATA SCIENCE,Excel,2.03,3,hyderabad
+APP1108,25.0,Male,computer science,Machine Learning,5.5,1, Lahore 
+APP1109,28.0,female, AI ,python,3.61,0,Hyderabad
+APP1110,20.0,male,ai,Pandas,,1,hyderabad
+APP1111,18.0,Male,ai,Power BI,2.53,1,karachi
+APP1112,25.0,male,IT,Excel,,1, Lahore 
+APP1113,20.0,FEMALE,Computer Science,Pandas,2.59,0,Islamabad
+APP1114,20.0,MALE, AI ,python,,2,hyderabad
+APP1115,18.0,female,it,Machine Learning,3.04,0, Lahore 
+APP1116,28.0,FEMALE,AI,Python,2.7,1,Karachi
+APP1117,22.0,Male,Data Science,Power BI,2.74,0,karachi
+APP1118,27.0,Male,Artificial Intelligence, SQL ,2.0,3,Hyderabad
+APP1119,24.0,Male,computer science,Excel,2.6,2,Karachi
+APP1120,27.0,Male,Computer Science,python,3.29,0,Karachi
+APP1121,26.0,Male,Computer Science,Python,3.95,3,karachi
+APP1122,29.0,male,Computer Science, SQL ,,2,Hyderabad
+APP1123,24.0,FEMALE,AI,Data Analysis,2.05,3,Islamabad
+APP1124,26.0,female,AI,python,3.8,2,hyderabad
+APP1125,25.0,MALE,Artificial Intelligence,python,-1.0,0,Hyderabad
+APP1126,,MALE,it, SQL ,3.56,3, Lahore 
+APP1127,19.0,FEMALE, AI ,Python,2.92,1,Karachi
+APP1128,,FEMALE,Computer Science,Data Analysis,2.8,3, Lahore 
+APP1129,24.0,MALE,ai,Pandas,2.61,2,Islamabad
+APP1130,24.0,MALE,DATA SCIENCE,Pandas,2.13,0, Lahore 
+APP1131,25.0,male,ai,Machine Learning,2.46,2,Hyderabad
+APP1132,22.0,Female,IT,Python,2.49,3, Lahore 
+APP1133,20.0,female,ai,Power BI,2.97,3,Islamabad
+APP1134,29.0,Male,IT,Excel,3.49,1,Islamabad
+APP1135,25.0,Female,Data Science, SQL ,2.95,0,Islamabad
+APP1136,23.0,FEMALE,DATA SCIENCE,Machine Learning,2.12,0,Hyderabad
+APP1137,28.0,MALE,ai,Data Analysis,3.92,3,Islamabad
+APP1138,20.0,Female,Data Science, SQL ,3.89,0,Karachi
+APP1139,18.0,female,computer science, SQL ,3.57,1,Islamabad
+APP1140,20.0,FEMALE, AI ,Python,3.98,2, Lahore 
+APP1141,22.0,Male,Data Science,Excel,3.09,0,hyderabad
+APP1142,20.0,Male, AI ,Power BI,3.93,3, Lahore 
+APP1143,18.0,female,ai,Pandas,2.15,2,hyderabad
+APP1144,22.0,female,it,python,2.73,2, Lahore 
+APP1145,27.0,MALE,Data Science,python,2.45,1,Hyderabad
+APP1146,24.0,Male,DATA SCIENCE, SQL ,2.39,3, Lahore 
+APP1147,24.0,FEMALE,ai,Pandas,2.28,0,Hyderabad
+APP1148,28.0,Female,Computer Science,Pandas,3.24,3,Hyderabad
+APP1149,26.0,FEMALE,AI,Excel,3.56,2,Islamabad
+APP1150,27.0,male,Data Science,Data Analysis,-1.0,3,Karachi
+APP1151,27.0,male,DATA SCIENCE,Data Analysis,2.29,0,hyderabad
+APP1152,29.0,female,computer science,Machine Learning,3.62,0,Islamabad
+APP1153,20.0,MALE,Computer Science,Python,3.27,1,Islamabad
+APP1154,24.0,male,computer science,Excel,2.78,0,Hyderabad
+APP1155,18.0,Male,ai,Excel,3.35,0,Hyderabad
+APP1156,21.0,FEMALE,AI,Python,2.52,3,hyderabad
+APP1157,21.0,FEMALE,Data Science,Pandas,2.69,3, Lahore 
+APP1158,22.0,female,Data Science,Data Analysis,,2, Lahore 
+APP1159,24.0,Female,it,Data Analysis,2.58,1,Islamabad
+APP1160,24.0,female,it,Pandas,2.94,3,karachi
+APP1161,28.0,Female,ai,Data Analysis,3.78,0,karachi
+APP1162,21.0,female,ai, SQL ,5.5,2, Lahore 
+APP1163,24.0,female,AI,Excel,2.12,3,karachi
+APP1164,28.0,female,it,python,2.29,1, Lahore 
+APP1165,20.0,Female,DATA SCIENCE,Python,2.02,1,Hyderabad
+APP1166,23.0,Female,DATA SCIENCE,Data Analysis,3.26,2,Islamabad
+APP1167,29.0,female,AI,Machine Learning,2.9,2,Karachi
+APP1168,19.0,male,DATA SCIENCE,Data Analysis,2.27,2,Islamabad
+APP1169,27.0,MALE,IT,Data Analysis,3.92,2, Lahore 
+APP1170,26.0,MALE, AI ,Power BI,3.06,2, Lahore 
+APP1171,150.0,MALE,AI, SQL ,2.48,0,Islamabad
+APP1172,23.0,Female,AI,Python,3.0,0,hyderabad
+APP1173,29.0,Female,Artificial Intelligence,Power BI,3.36,3, Lahore 
+APP1174,29.0,male,Computer Science,Power BI,2.15,1,karachi
+APP1175,29.0,MALE,Computer Science,Machine Learning,2.55,0,karachi
+APP1176,29.0,MALE,IT,Excel,3.61,0, Lahore 
+APP1177,21.0,female,it,Machine Learning,2.92,0, Lahore 
+APP1178,28.0,Female,ai,Excel,3.09,3,hyderabad
+APP1179,27.0,MALE,ai,Excel,,2,karachi
+APP1180,24.0,FEMALE,computer science,Python,2.09,3, Lahore 
+APP1181,29.0,male,IT,Data Analysis,2.33,1, Lahore 
+APP1182,26.0,FEMALE,AI,Python,2.89,1,hyderabad
+APP1183,24.0,FEMALE,IT, SQL ,2.42,1,hyderabad
+APP1184,18.0,male,IT,Excel,2.1,1,Islamabad
+APP1185,18.0,FEMALE,IT,Power BI,3.69,0,hyderabad
+APP1186,26.0,MALE,Computer Science,Data Analysis,3.96,0,Karachi
+APP1187,28.0,Female,IT,python,3.59,3,karachi
+APP1188,26.0,male, AI , SQL ,3.71,2,Islamabad
+APP1189,21.0,female,ai,Python,2.48,1,Karachi
+APP1190,26.0,FEMALE,computer science,Machine Learning,3.92,3, Lahore 
+APP1191,20.0,male, AI , SQL ,2.39,0, Lahore 
+APP1192,24.0,Male,computer science, SQL ,3.9,0,Islamabad
+APP1193,23.0,Male,Artificial Intelligence,Data Analysis,3.99,2,hyderabad
+APP1194,25.0,Female,computer science, SQL ,3.42,2, Lahore 
+APP1195,28.0,MALE,ai, SQL ,3.96,2,Hyderabad
+APP1196,26.0,Female,ai,python,3.14,3,Islamabad
+APP1197,22.0,Female,IT,Pandas,2.52,0,Karachi
+APP1198,,Female,Data Science,Machine Learning,2.87,0,Islamabad
+APP1199,20.0,Female,Artificial Intelligence,Machine Learning,3.19,2,karachi
+APP1200,27.0,female,AI,Machine Learning,2.15,1,hyderabad
+APP1201,29.0,female,DATA SCIENCE,Excel,3.24,2,hyderabad
+APP1202,25.0,male,computer science,Power BI,3.96,3,Islamabad
+APP1203,28.0,Male,Data Science,Pandas,2.38,2, Lahore 
+APP1204,23.0,Female,IT,Machine Learning,3.59,2, Lahore 
+APP1205,25.0,male,Computer Science, SQL ,3.82,3,Hyderabad
+APP1206,26.0,Male,AI, SQL ,5.5,2,Hyderabad
+APP1207,21.0,FEMALE,it,Machine Learning,,0,hyderabad
+APP1208,18.0,MALE,Data Science,Data Analysis,3.04,1,Hyderabad
+APP1209,18.0,female,Computer Science,Machine Learning,3.95,2,Karachi
+APP1210,27.0,FEMALE,Artificial Intelligence, SQL ,3.51,3,Hyderabad
+APP1211,21.0,Male,IT,Excel,2.32,1,Karachi
+APP1212,,FEMALE,AI,Python,2.95,3,Hyderabad
+APP1213,24.0,MALE,AI,Python,3.44,1,hyderabad
+APP1214,19.0,Male,AI,Pandas,2.49,1,hyderabad
+APP1215,20.0,FEMALE,Artificial Intelligence,Pandas,3.28,2,Karachi
+APP1216,18.0,female,computer science,Machine Learning,3.33,0,Islamabad
+APP1217,22.0,female,it,python,2.33,2,hyderabad
+APP1218,18.0,male,Artificial Intelligence,Machine Learning,3.13,3,Islamabad
+APP1219,25.0,FEMALE,DATA SCIENCE,Data Analysis,,3, Lahore 
+APP1220,18.0,Female,it,Machine Learning,3.0,1,Karachi
+APP1221,28.0,FEMALE,ai,Pandas,2.02,1,hyderabad
+APP1222,18.0,Male,IT,Python,2.02,0,karachi
+APP1223,19.0,Male,Artificial Intelligence, SQL ,2.71,2, Lahore 
+APP1224,19.0,FEMALE,Computer Science,Machine Learning,3.85,3,Islamabad
+APP1225,29.0,MALE,it, SQL ,2.46,1,hyderabad
+APP1226,23.0,female,DATA SCIENCE, SQL ,3.27,0,Karachi
+APP1227,24.0,Male,ai,python,2.44,3,Hyderabad
+APP1228,22.0,female,computer science, SQL ,2.64,1,karachi
+APP1229,18.0,Male,Computer Science,Python,3.7,3,Islamabad
+APP1230,18.0,male,it,Excel,3.46,0, Lahore 
+APP1231,20.0,Female,IT,Excel,2.19,0,Karachi
+APP1232,19.0,Male,Computer Science,Power BI,2.86,3,karachi
+APP1233,22.0,female,ai,Data Analysis,2.06,2,Karachi
+APP1234,29.0,male,Computer Science,Machine Learning,2.96,3,hyderabad
+APP1235,27.0,Male, AI ,Data Analysis,3.32,1,Hyderabad
+APP1236,23.0,MALE,Data Science,Python,2.24,2, Lahore 
+APP1237,24.0,Female,computer science, SQL ,2.58,1,Karachi
+APP1238,21.0,Male,ai,Excel,2.8,3,Islamabad
+APP1239,24.0,male,Computer Science,Data Analysis,3.84,2,hyderabad
+APP1240,28.0,MALE,Data Science,Python,3.99,1,hyderabad
+APP1241,,FEMALE,Data Science,Excel,2.09,3, Lahore 
+APP1242,28.0,male,Computer Science, SQL ,3.52,3,hyderabad
+APP1243,18.0,male,IT,Data Analysis,2.74,2,Islamabad
+APP1244,23.0,MALE, AI ,Excel,2.78,3,Karachi
+APP1245,25.0,male,Artificial Intelligence,Machine Learning,3.51,0, Lahore 
+APP1246,22.0,MALE, AI ,Pandas,3.84,1,hyderabad
+APP1247,21.0,Male,Computer Science,Machine Learning,3.9,1,hyderabad
+APP1248,19.0,MALE,computer science,Power BI,3.15,3,Islamabad
+APP1249,23.0,MALE,Artificial Intelligence,Power BI,2.71,3,Hyderabad
+APP1250,23.0,Female,ai,Excel,3.58,0,Hyderabad
+APP1251,28.0,MALE, AI ,Pandas,2.5,2,hyderabad
+APP1252,18.0,MALE,Computer Science,Python,3.13,3,Karachi
+APP1253,26.0,FEMALE, AI ,Machine Learning,2.72,3, Lahore 
+APP1254,29.0,Male,Artificial Intelligence,Python,3.31,3,hyderabad
+APP1255,28.0,Female,DATA SCIENCE,Pandas,2.48,3,karachi
+APP1256,23.0,FEMALE,it,Python,2.38,1, Lahore 
+APP1257,20.0,female, AI ,Pandas,3.84,3,Hyderabad
+APP1258,21.0,Male,ai,Excel,2.2,1,hyderabad
+APP1259,29.0,Male,ai,Python,3.01,3,Islamabad
+APP1260,28.0,female,AI,Machine Learning,2.44,2,karachi
+APP1261,21.0,MALE, AI , SQL ,2.08,0,hyderabad
+APP1262,20.0,FEMALE,it,Power BI,2.07,2,Karachi
+APP1263,27.0,male,IT, SQL ,2.35,3,karachi
+APP1264,20.0,Female,Data Science,Python,3.73,3,hyderabad
+APP1265,20.0,male,it, SQL ,2.56,3,Karachi
+APP1266,21.0,female,Data Science,Machine Learning,3.9,2,karachi
+APP1267,24.0,Male,Data Science,Machine Learning,3.16,3,Karachi
+APP1268,21.0,Male,DATA SCIENCE,Python,2.87,2,Karachi
+APP1269,26.0,Female,AI,Excel,3.16,1,karachi
+APP1270,18.0,Male,it, SQL ,3.03,0,karachi
+APP1271,25.0,Male,it,Excel,3.52,0,Karachi
+APP1272,24.0,Female,DATA SCIENCE,Excel,2.56,2,Hyderabad
+APP1273,150.0,FEMALE, AI ,Pandas,,1,karachi
+APP1274,25.0,FEMALE, AI ,python,3.79,2,hyderabad
+APP1275,18.0,Female, AI ,Python,3.89,1, Lahore 
+APP1276,28.0,female,computer science,Power BI,3.79,3,Islamabad
+APP1277,29.0,Male,Data Science,Machine Learning,2.84,1,Karachi
+APP1278,26.0,Male,computer science,Machine Learning,,1,Karachi
+APP1279,26.0,female,AI,Python,2.95,1,Islamabad
+APP1280,19.0,FEMALE,DATA SCIENCE,Pandas,3.0,0,Hyderabad
+APP1281,24.0,MALE,it,Data Analysis,2.41,1,Islamabad
+APP1282,27.0,MALE,Data Science,Data Analysis,3.18,3,karachi
+APP1283,20.0,MALE,computer science,Data Analysis,2.37,3,Islamabad
+APP1284,24.0,FEMALE,computer science,Pandas,2.66,3,Karachi
+APP1285,29.0,FEMALE,Computer Science,Power BI,3.71,1,Islamabad
+APP1286,,female,computer science,Machine Learning,2.41,2, Lahore 
+APP1287,26.0,Male,IT,Python,2.14,2,hyderabad
+APP1288,21.0,female,it,Pandas,2.14,3,karachi
+APP1289,29.0,female,IT,Machine Learning,3.88,0,Islamabad
+APP1290,18.0,FEMALE,it,Excel,3.01,2,Karachi
+APP1291,19.0,MALE,DATA SCIENCE, SQL ,2.82,1,hyderabad
+APP1292,18.0,male,it, SQL ,3.62,2,karachi
+APP1293,29.0,Male,IT,Pandas,3.67,3,Karachi
+APP1294,22.0,FEMALE,it,Machine Learning,,0,Hyderabad
+APP1295,22.0,MALE,DATA SCIENCE,python,3.39,2, Lahore 
+APP1296,28.0,male,DATA SCIENCE,Power BI,3.54,2,Hyderabad
+APP1297,24.0,male,AI,Data Analysis,3.31,3, Lahore 
+APP1298,,FEMALE,it,Power BI,2.3,0,Islamabad
+APP1299,26.0,Female,Computer Science,Power BI,3.75,0,karachi
+APP1300,20.0,Male, AI ,Pandas,3.08,3,Islamabad
+APP1301,20.0,male,ai,Excel,2.56,1, Lahore 
+APP1302,20.0,FEMALE,DATA SCIENCE,Power BI,2.85,2, Lahore 
+APP1303,21.0,FEMALE,Artificial Intelligence, SQL ,2.08,1, Lahore 
+APP1304,25.0,MALE, AI ,Excel,2.26,2,hyderabad
+APP1305,23.0,Female,Data Science,Python,3.53,2,Karachi
+APP1306,25.0,Male,it,Power BI,2.0,1,karachi
+APP1307,18.0,female,IT,Power BI,2.83,3,Islamabad
+APP1308,25.0,MALE,ai,Python,3.05,3,Islamabad
+APP1309,21.0,male,Artificial Intelligence,Power BI,2.11,2,Hyderabad
+APP1310,28.0,male, AI ,Python,3.95,3, Lahore 
+APP1311,18.0,MALE,it,Excel,2.45,2, Lahore 
+APP1312,25.0,FEMALE,AI, SQL ,2.61,3, Lahore 
+APP1313,21.0,male,Data Science,Python,2.61,2,Islamabad
+APP1314,23.0,Female,ai,python,2.46,3,Hyderabad
+APP1315,25.0,Male,Computer Science,Pandas,2.0,0,Karachi
+APP1316,21.0,Female,AI,Pandas,3.46,1,hyderabad
+APP1317,20.0,male,Artificial Intelligence,Python,3.93,0,karachi
+APP1318,26.0,female,ai,Pandas,2.45,1,Karachi
+APP1319,20.0,Male,AI,Power BI,3.33,1,Islamabad
+APP1320,26.0,Male,Data Science,Data Analysis,3.48,2,hyderabad
+APP1321,19.0,MALE,Computer Science,Data Analysis,,1,hyderabad
+APP1322,19.0,MALE,AI,Pandas,2.85,0,hyderabad
+APP1323,19.0,female,computer science,Excel,2.61,0, Lahore 
+APP1324,23.0,FEMALE,Computer Science,Machine Learning,2.65,3,karachi
+APP1325,20.0,Male,Artificial Intelligence,Excel,3.43,0,Islamabad
+APP1326,26.0,female,Data Science,Machine Learning,3.63,3,Islamabad
+APP1327,21.0,MALE,it,Data Analysis,5.5,1,hyderabad
+APP1328,18.0,MALE,IT,Data Analysis,2.74,0,Islamabad
+APP1329,21.0,Male,IT,Python,3.8,1,karachi
+APP1330,18.0,Female,IT, SQL ,3.61,0,karachi
+APP1331,22.0,male,ai,python,3.97,0,Hyderabad
+APP1332,21.0,MALE,Artificial Intelligence,Excel,3.51,3,Hyderabad
+APP1333,25.0,FEMALE,Data Science,Power BI,2.79,1,Karachi
+APP1334,25.0,FEMALE,Computer Science,Machine Learning,3.18,0,karachi
+APP1335,24.0,MALE,ai,Pandas,3.32,2,karachi
+APP1336,20.0,Female,Artificial Intelligence,Power BI,2.16,1,karachi
+APP1337,18.0,Female,it, SQL ,3.09,1,Hyderabad
+APP1338,18.0,female,computer science,Machine Learning,3.42,1,hyderabad
+APP1339,29.0,FEMALE,Data Science,Excel,2.33,3,hyderabad
+APP1340,28.0,female,IT,Python,3.56,2,Islamabad
+APP1341,20.0,FEMALE,AI,Power BI,3.17,1,hyderabad
+APP1342,23.0,male,Data Science, SQL ,3.9,0, Lahore 
+APP1343,24.0,male,DATA SCIENCE,Excel,2.08,0,Hyderabad
+APP1344,23.0,Male,Artificial Intelligence,Data Analysis,2.53,3,karachi
+APP1345,23.0,female, AI ,Data Analysis,3.2,0,hyderabad
+APP1346,23.0,MALE,it,Excel,2.59,1,Hyderabad
+APP1347,20.0,female,computer science,Excel,3.43,0,hyderabad
+APP1348,23.0,MALE,it,Excel,3.52,1,Karachi
+APP1349,25.0,Female,Data Science,Machine Learning,2.21,0,karachi
+APP1350,28.0,female, AI ,Excel,3.03,2,Karachi
+APP1351,28.0,Female,DATA SCIENCE,Power BI,3.02,3,karachi
+APP1352,19.0,male,Computer Science, SQL ,2.74,3,Hyderabad
+APP1353,22.0,male,AI,Machine Learning,3.87,2,Islamabad
+APP1354,18.0,Male, AI ,Excel,3.66,2,hyderabad
+APP1355,29.0,female,Artificial Intelligence,python,3.39,3,hyderabad
+APP1356,18.0,Female,IT,Pandas,3.43,2, Lahore 
+APP1357,22.0,MALE,DATA SCIENCE,python,2.92,1,Karachi
+APP1358,29.0,male,AI, SQL ,3.84,0,hyderabad
+APP1359,20.0,male,computer science,Data Analysis,3.39,3,Hyderabad
+APP1360,21.0,MALE,IT,Python,3.46,2,Islamabad
+APP1361,20.0,Female,Data Science,Python,3.72,1,Hyderabad
+APP1362,18.0,Female, AI ,Pandas,2.55,3,Karachi
+APP1363,,female,AI,Data Analysis,3.61,2, Lahore 
+APP1364,29.0,female,ai,Machine Learning,2.39,3,hyderabad
+APP1365,29.0,FEMALE,Computer Science,Machine Learning,2.69,2,Hyderabad
+APP1366,22.0,FEMALE,Computer Science,Machine Learning,2.67,3,karachi
+APP1367,23.0,Male,DATA SCIENCE,Python,3.96,1,Islamabad
+APP1368,20.0,male,computer science,python,3.71,1,Hyderabad
+APP1369,,female,DATA SCIENCE,Python,3.4,0,Islamabad
+APP1370,26.0,Female,ai,Power BI,3.45,3,hyderabad
+APP1371,22.0,MALE,Artificial Intelligence,Excel,3.12,0,karachi
+APP1372,25.0,Female,computer science,Machine Learning,3.89,3, Lahore 
+APP1373,18.0,male,it,python,2.99,2, Lahore 
+APP1374,22.0,FEMALE,Artificial Intelligence, SQL ,2.76,2,karachi
+APP1375,20.0,Female,computer science,Pandas,2.33,0,Islamabad
+APP1376,29.0,Male,computer science, SQL ,3.57,3,hyderabad
+APP1377,18.0,male,ai,Excel,3.47,0,Hyderabad
+APP1378,21.0,FEMALE,Data Science,python,2.77,1,karachi
+APP1379,22.0,MALE,ai,Python,2.05,0,Karachi
+APP1380,24.0,FEMALE,computer science,Python,3.68,0,Islamabad
+APP1381,18.0,Male,AI,Power BI,2.02,2, Lahore 
+APP1382,20.0,male,Artificial Intelligence,Power BI,3.41,0,karachi
+APP1383,19.0,MALE,ai,Python,3.94,3, Lahore 
+APP1384,,Male,Data Science, SQL ,2.88,2,Islamabad
+APP1385,27.0,FEMALE, AI ,Pandas,2.47,0, Lahore 
+APP1386,23.0,Male,DATA SCIENCE,Machine Learning,3.41,1,karachi
+APP1387,27.0,male,computer science, SQL ,3.63,0,Islamabad
+APP1388,20.0,female,it,Pandas,3.09,0,Karachi
+APP1389,25.0,Male, AI ,Power BI,3.93,0,karachi
+APP1390,25.0,Male,Computer Science,Excel,2.1,2,Hyderabad
+APP1391,150.0,FEMALE,IT,Pandas,3.01,3,hyderabad
+APP1392,23.0,FEMALE,Data Science,Python,3.44,1,karachi
+APP1393,24.0,MALE,it,Power BI,3.73,0,Islamabad
+APP1394,19.0,FEMALE,IT,Power BI,2.36,3,hyderabad
+APP1395,28.0,Female,Data Science,Machine Learning,3.6,3,karachi
+APP1396,27.0,male,AI,Python,3.11,2,Karachi
+APP1397,19.0,male,DATA SCIENCE,Machine Learning,2.79,1,Karachi
+APP1398,27.0,female, AI ,Python,,2,Hyderabad
+APP1399,18.0,female,Artificial Intelligence,Machine Learning,3.73,3, Lahore 
+APP1400,25.0,male,Data Science,Pandas,2.31,3,hyderabad
+APP1401,18.0,female,Artificial Intelligence, SQL ,2.62,3,Islamabad
+APP1402,26.0,MALE,DATA SCIENCE,Excel,,2,Islamabad
+APP1403,28.0,FEMALE,computer science,Excel,3.74,1, Lahore 
+APP1404,23.0,male,Computer Science,Python,3.35,0,Karachi
+APP1405,24.0,female, AI ,python,3.59,2,Karachi
+APP1406,27.0,male,DATA SCIENCE,Data Analysis,2.5,3,karachi
+APP1407,24.0,Female,DATA SCIENCE,Power BI,3.25,2,Hyderabad
+APP1408,27.0,Male,AI,Power BI,3.14,3,hyderabad
+APP1409,20.0,FEMALE,IT,Python,3.67,0,Hyderabad
+APP1410,19.0,male,Computer Science,Pandas,3.81,0,Hyderabad
+APP1411,,Male, AI ,Machine Learning,2.02,1,karachi
+APP1412,25.0,female,computer science,python,3.35,3,Hyderabad
+APP1413,,Male,computer science, SQL ,2.1,1, Lahore 
+APP1414,27.0,FEMALE,ai,Machine Learning,3.1,1,karachi
+APP1415,24.0,male,DATA SCIENCE,Machine Learning,2.58,0, Lahore 
+APP1416,26.0,Female,Data Science,Python,2.61,2,karachi
+APP1417,21.0,female,AI,Python,2.71,2,Hyderabad
+APP1418,21.0,male,Computer Science,Pandas,3.24,1, Lahore 
+APP1419,18.0,FEMALE,computer science,Power BI,2.67,0, Lahore 
+APP1420,25.0,female, AI ,Python,3.47,3, Lahore 
+APP1421,29.0,MALE,ai,Python,2.81,2,karachi
+APP1422,20.0,Male, AI ,Python,2.14,1,Islamabad
+APP1423,24.0,FEMALE,AI,Pandas,3.57,2,Hyderabad
+APP1424,29.0,MALE,Data Science,Power BI,2.57,2, Lahore 
+APP1425,,male,ai, SQL ,2.87,3,hyderabad
+APP1426,19.0,Female,ai, SQL ,3.37,0,Islamabad
+APP1427,24.0,female,IT,Data Analysis,2.66,3,hyderabad
+APP1428,23.0,Male,Computer Science,Data Analysis,2.11,0,Hyderabad
+APP1429,20.0,female,ai,Python,2.75,2,Hyderabad
+APP1430,26.0,male,IT,Data Analysis,3.89,1, Lahore 
+APP1431,,female,IT,Power BI,3.28,3, Lahore 
+APP1432,23.0,Male,AI,Pandas,3.34,0,karachi
+APP1433,27.0,male,Artificial Intelligence, SQL ,3.26,2,Islamabad
+APP1434,27.0,female, AI ,Machine Learning,-1.0,0,Islamabad
+APP1435,,Female,Data Science, SQL ,2.84,0, Lahore 
+APP1436,18.0,FEMALE,it, SQL ,3.5,0,Hyderabad
+APP1437,21.0,male, AI ,Power BI,2.2,2, Lahore 
+APP1438,27.0,FEMALE,ai,Data Analysis,2.56,1,Hyderabad
+APP1439,23.0,male,Data Science,Machine Learning,2.55,1,Hyderabad
+APP1440,23.0,Female,computer science,Power BI,,1, Lahore 
+APP1441,28.0,FEMALE,Artificial Intelligence,Python,3.96,0,Karachi
+APP1442,29.0,MALE,computer science,Pandas,2.14,2,Islamabad
+APP1443,22.0,Male,computer science,Excel,3.04,0,hyderabad
+APP1444,18.0,MALE,Computer Science, SQL ,2.36,1,Hyderabad
+APP1445,25.0,female, AI ,Excel,3.94,1,Hyderabad
+APP1446,22.0,Female,it,Pandas,2.23,2,Karachi
+APP1447,29.0,MALE,AI,Pandas,2.81,0,hyderabad
+APP1448,29.0,male,it,Power BI,3.48,3,karachi
+APP1449,29.0,female,computer science,Power BI,3.41,3,Karachi
+APP1450,22.0,female,ai,Power BI,2.85,1,hyderabad
+APP1451,24.0,MALE,Artificial Intelligence,Excel,2.69,2,Karachi
+APP1452,21.0,MALE,DATA SCIENCE,Power BI,5.5,0,Hyderabad
+APP1453,23.0,Female,it,Pandas,2.53,0,Islamabad
+APP1454,21.0,Male,computer science,Python,2.41,1,Karachi
+APP1455,20.0,MALE,Artificial Intelligence,Power BI,2.97,1,karachi
+APP1456,24.0,MALE,Data Science,python,2.54,0, Lahore 
+APP1457,25.0,FEMALE, AI ,Data Analysis,2.57,0,hyderabad
+APP1458,21.0,male,IT,Excel,3.31,1,Karachi
+APP1459,,FEMALE,Computer Science,python,3.94,0,Karachi
+APP1460,29.0,FEMALE,Artificial Intelligence,Power BI,3.21,3,karachi
+APP1461,27.0,female,ai,Pandas,2.15,1,Islamabad
+APP1462,20.0,Male,ai,Python,2.15,0,Karachi
+APP1463,18.0,male,Artificial Intelligence, SQL ,3.9,1,Karachi
+APP1464,25.0,Female,ai,Machine Learning,2.59,2,Islamabad
+APP1465,20.0,Female, AI ,Data Analysis,2.18,1,karachi
+APP1466,29.0,MALE,ai,Machine Learning,3.2,1,hyderabad
+APP1467,27.0,MALE,it,Power BI,3.25,2,hyderabad
+APP1468,24.0,Female,IT,Data Analysis,3.3,3,Karachi
+APP1469,27.0,MALE,ai,Data Analysis,2.53,0,Islamabad
+APP1470,22.0,Male,IT,Python,2.03,2,Karachi
+APP1471,27.0,FEMALE,computer science,Data Analysis,,1, Lahore 
+APP1472,22.0,MALE,AI,Excel,2.5,0,hyderabad
+APP1473,24.0,female, AI ,python,3.35,2,Hyderabad
+APP1474,,MALE,AI,python,3.41,0, Lahore 
+APP1475,29.0,male,computer science,python,3.22,0,Karachi
+APP1476,22.0,Male, AI ,Excel,2.63,2,karachi
+APP1477,18.0,male,Artificial Intelligence,Machine Learning,,0,hyderabad
+APP1478,27.0,male,Artificial Intelligence,Python,3.2,3,Hyderabad
+APP1479,27.0,female,IT,Data Analysis,3.73,2, Lahore 
+APP1480,18.0,Male,computer science,Excel,3.89,3,hyderabad
+APP1481,19.0,Male,IT,python,2.21,1,Islamabad
+APP1482,23.0,Male,Computer Science,Power BI,,0,karachi
+APP1483,26.0,Male,ai, SQL ,3.89,1, Lahore 
+APP1484,25.0,Male,DATA SCIENCE,Data Analysis,3.47,1,Islamabad
+APP1485,22.0,female,Computer Science,Excel,-1.0,0,Karachi
+APP1486,18.0,MALE,ai,Pandas,2.41,2,Islamabad
+APP1487,24.0,male, AI ,Excel,3.18,0, Lahore 
+APP1488,22.0,Male,IT,Python,3.4,1, Lahore 
+APP1489,23.0,MALE, AI ,Python,3.36,1,Karachi
+APP1490,24.0,MALE, AI ,Excel,2.82,2,Islamabad
+APP1491,20.0,male,ai,python,2.03,0,Islamabad
+APP1492,29.0,female,computer science, SQL ,,1,Karachi
+APP1493,27.0,Female,ai,Data Analysis,2.51,3,Islamabad
+APP1494,20.0,Female,Data Science,Python,2.9,1,hyderabad
+APP1495,22.0,MALE,Artificial Intelligence,Data Analysis,3.92,1,Karachi
+APP1496,23.0,FEMALE,Artificial Intelligence,python,2.8,2,karachi
+APP1497,26.0,FEMALE,Computer Science,Data Analysis,3.68,3, Lahore 
+APP1498,29.0,male,Artificial Intelligence,Power BI,2.38,1,karachi
+APP1499,,Female,ai,Python,3.34,1,hyderabad
+APP1500,18.0,MALE,it,python,3.95,3,hyderabad
+APP1501,21.0,female,IT,python,2.2,0,Hyderabad
+APP1502,22.0,Female,ai, SQL ,2.02,0,Hyderabad
+APP1503,29.0,MALE,ai, SQL ,2.87,1,Hyderabad
+APP1504,27.0,MALE,DATA SCIENCE,Power BI,2.19,1,Karachi
+APP1505,27.0,Male,IT,python,3.5,0,Islamabad
+APP1506,22.0,female,Data Science,Machine Learning,3.83,2,hyderabad
+APP1507,24.0,Male,Artificial Intelligence,python,2.87,3,karachi
+APP1508,21.0,male,IT, SQL ,2.52,3,karachi
+APP1509,18.0,Male,Artificial Intelligence,Machine Learning,2.87,2,karachi
+APP1510,22.0,Male,Computer Science,Python,3.45,2,karachi
+APP1511,24.0,Female,IT,Python,2.02,2,Hyderabad
+APP1512,27.0,FEMALE,Artificial Intelligence,Data Analysis,3.18,2,karachi
+APP1513,27.0,MALE,Data Science,Excel,3.23,2,Islamabad
+APP1514,23.0,female,AI, SQL ,3.28,2,Hyderabad
+APP1515,22.0,Male, AI ,Excel,2.48,3,karachi
+APP1516,21.0,female, AI ,Machine Learning,3.43,2,Karachi
+APP1517,19.0,FEMALE,Data Science, SQL ,2.18,0, Lahore 
+APP1518,21.0,FEMALE,DATA SCIENCE,Power BI,2.4,2, Lahore 
+APP1519,27.0,Male,AI,python,3.75,2, Lahore 
+APP1520,27.0,male,Computer Science,Power BI,3.48,3,Hyderabad
+APP1521,,Male,Data Science,Machine Learning,2.03,3,karachi
+APP1522,27.0,Female, AI , SQL ,2.5,2,hyderabad
+APP1523,18.0,MALE, AI ,Pandas,2.43,3,hyderabad
+APP1524,25.0,male, AI ,Machine Learning,2.54,1,hyderabad
+APP1525,22.0,Male,computer science,Pandas,2.5,3,Hyderabad
+APP1526,21.0,female,Data Science,python,2.13,3,Islamabad
+APP1527,25.0,male,ai,Python,2.92,3,Karachi
+APP1528,24.0,male,Computer Science,Python,,3,Karachi
+APP1529,19.0,Male, AI ,Machine Learning,3.21,0, Lahore 
+APP1530,18.0,male,Artificial Intelligence,Excel,3.35,0, Lahore 
+APP1531,29.0,female,Data Science, SQL ,2.16,0,hyderabad
+APP1532,,FEMALE,computer science, SQL ,3.9,2,hyderabad
+APP1533,21.0,male,Data Science,Python,3.68,2, Lahore 
+APP1534,,FEMALE,Computer Science,Data Analysis,3.61,1,karachi
+APP1535,150.0,female,computer science,Power BI,3.65,0,Islamabad
+APP1536,,Male,Computer Science,Data Analysis,3.87,2,Islamabad
+APP1537,20.0,MALE,Data Science,python,3.09,3,Islamabad
+APP1538,150.0,male,ai,Power BI,2.4,3,Islamabad
+APP1539,18.0,MALE,Computer Science,Power BI,3.23,0, Lahore 
+APP1540,18.0,female,computer science,Machine Learning,3.49,1,Karachi
+APP1541,20.0,male,computer science,Python,3.48,1, Lahore 
+APP1542,28.0,FEMALE,Computer Science,Data Analysis,3.04,3,Islamabad
+APP1543,,Female,it,Data Analysis,2.14,1, Lahore 
+APP1544,29.0,MALE,Data Science,Python,2.74,0,Islamabad
+APP1545,20.0,male,it,Data Analysis,3.84,3,Hyderabad
+APP1546,18.0,MALE,DATA SCIENCE,Pandas,3.17,2,hyderabad
+APP1547,18.0,male,Data Science,Python,3.08,2,Karachi
+APP1548,25.0,Male,Computer Science,Machine Learning,2.54,1,Hyderabad
+APP1549,27.0,FEMALE,AI,Excel,2.74,3,karachi
+APP1550,28.0,MALE,Computer Science,Power BI,3.79,3, Lahore 
+APP1551,29.0,Female,it,Machine Learning,3.33,2,karachi
+APP1552,29.0,Female,ai, SQL ,3.57,3, Lahore 
+APP1553,19.0,female,Computer Science,python,2.91,3,hyderabad
+APP1554,,male,Computer Science,Excel,3.26,3,Hyderabad
+APP1555,19.0,MALE,ai, SQL ,2.5,1,hyderabad
+APP1556,20.0,female,Computer Science,Power BI,3.41,3,Islamabad
+APP1557,24.0,MALE, AI ,Data Analysis,2.86,0,hyderabad
+APP1558,18.0,male,AI,Python,2.89,1,hyderabad
+APP1559,27.0,Female,Artificial Intelligence,Power BI,3.3,3,Islamabad
+APP1560,25.0,Male,AI,Machine Learning,3.87,3, Lahore 
+APP1561,27.0,Female,Computer Science,python,2.13,0,Islamabad
+APP1562,27.0,female, AI ,Machine Learning,3.65,1,Hyderabad
+APP1563,27.0,FEMALE,Data Science,Excel,2.58,2,hyderabad
+APP1564,19.0,Male,Computer Science,Excel,2.89,2,Islamabad
+APP1565,20.0,female,it,python,2.04,1,hyderabad
+APP1566,26.0,male, AI ,Pandas,2.6,3,Hyderabad
+APP1567,24.0,Male,ai, SQL ,3.01,3,karachi
+APP1568,21.0,female, AI , SQL ,,2,Hyderabad
+APP1569,27.0,male,ai,Excel,,2,Karachi
+APP1570,22.0,Female,DATA SCIENCE,Excel,3.85,2,Karachi
+APP1571,19.0,FEMALE,Artificial Intelligence,Data Analysis,2.21,0,Karachi
+APP1572,28.0,male,IT,Python,3.53,2,hyderabad
+APP1573,25.0,MALE, AI ,Data Analysis,2.82,0, Lahore 
+APP1574,,male,computer science,Data Analysis,3.31,1, Lahore 
+APP1575,26.0,male,it,Pandas,2.52,3, Lahore 
+APP1576,22.0,FEMALE,Computer Science, SQL ,2.32,2,hyderabad
+APP1577,26.0,MALE,it,Pandas,2.32,3,Hyderabad
+APP1578,21.0,female,AI,Pandas,2.14,3, Lahore 
+APP1579,27.0,female,IT,python,2.37,2,karachi
+APP1580,22.0,male,AI, SQL ,3.33,2,Karachi
+APP1581,26.0,MALE,DATA SCIENCE,Python,3.76,1,Hyderabad
+APP1582,25.0,MALE,IT,Machine Learning,3.63,0,Karachi
+APP1583,20.0,FEMALE,IT,Excel,3.37,0, Lahore 
+APP1584,18.0,Female,AI,Excel,2.22,3,Hyderabad
+APP1585,20.0,female,ai,Python,2.58,2,Islamabad
+APP1586,150.0,FEMALE,AI,Pandas,2.62,1,karachi
+APP1587,19.0,Male,it,Data Analysis,2.5,1, Lahore 
+APP1588,18.0,female,ai,python,3.03,1, Lahore 
+APP1589,24.0,FEMALE,it,Pandas,3.07,1,karachi
+APP1590,25.0,female,DATA SCIENCE,Excel,5.5,1,karachi
+APP1591,24.0,Female,Computer Science,Power BI,2.71,0,Islamabad
+APP1592,22.0,Male,Data Science,Data Analysis,3.66,0, Lahore 
+APP1593,29.0,Female,ai,Excel,3.58,0,hyderabad
+APP1594,18.0,Male,DATA SCIENCE,Power BI,2.62,2, Lahore 
+APP1595,24.0,male,computer science,Pandas,3.83,3,Karachi
+APP1596,24.0,FEMALE,DATA SCIENCE,Python,3.91,1,Hyderabad
+APP1597,26.0,Male,AI,Python,2.65,2,Hyderabad
+APP1598,20.0,Female,AI,Data Analysis,2.71,1,Karachi
+APP1599,26.0,female,Data Science,Excel,3.01,0,Hyderabad
+APP1600,18.0,Male,DATA SCIENCE, SQL ,3.88,2,karachi
+APP1601,18.0,FEMALE,Artificial Intelligence,Power BI,3.75,0,Hyderabad
+APP1602,21.0,Male,Computer Science,python,2.21,1,Hyderabad
+APP1603,26.0,MALE,AI,Excel,2.79,1,Karachi
+APP1604,23.0,female,Data Science,python,3.11,3,Islamabad
+APP1605,28.0,FEMALE,Computer Science,Excel,3.01,1,Hyderabad
+APP1606,20.0,FEMALE,DATA SCIENCE, SQL ,2.39,0,hyderabad
+APP1607,18.0,male,DATA SCIENCE, SQL ,3.72,1,Hyderabad
+APP1608,21.0,Female,IT,Data Analysis,5.5,3,Islamabad
+APP1609,29.0,male,Data Science,Data Analysis,3.68,3,Karachi
+APP1610,,FEMALE,AI, SQL ,3.72,0,Islamabad
+APP1611,,female,Artificial Intelligence,Machine Learning,3.5,2,Karachi
+APP1612,150.0,Male,DATA SCIENCE, SQL ,2.88,1,karachi
+APP1613,26.0,Male,Artificial Intelligence,Python,3.22,3,Karachi
+APP1614,24.0,female,DATA SCIENCE,Python,2.32,1,karachi
+APP1615,29.0,FEMALE,AI,Machine Learning,3.35,1,karachi
+APP1616,21.0,Male,Computer Science,Pandas,2.36,2,Karachi
+APP1617,20.0,Male, AI ,Power BI,3.39,3,hyderabad
+APP1618,27.0,Male,Computer Science,Pandas,2.46,1, Lahore 
+APP1619,22.0,Female,DATA SCIENCE,python,2.24,3,Karachi
+APP1620,22.0,Female,it,Pandas,2.33,0,Hyderabad
+APP1621,20.0,MALE, AI ,Excel,2.0,0,hyderabad
+APP1622,29.0,male, AI ,Pandas,3.44,1,hyderabad
+APP1623,26.0,female,Artificial Intelligence,Excel,3.46,3,Hyderabad
+APP1624,21.0,female,Data Science,Machine Learning,3.03,1, Lahore 
+APP1625,28.0,female,Artificial Intelligence,Python,2.32,3,hyderabad
+APP1626,22.0,MALE,Artificial Intelligence,Data Analysis,2.17,3,karachi
+APP1627,21.0,Female,it,Excel,2.04,2, Lahore 
+APP1628,22.0,FEMALE,Computer Science,Python,2.33,2,Hyderabad
+APP1629,24.0,FEMALE,Computer Science,Power BI,3.78,2, Lahore 
+APP1630,26.0,MALE,computer science,python,2.48,1,Karachi
+APP1631,24.0,FEMALE,DATA SCIENCE,Power BI,2.71,2, Lahore 
+APP1632,22.0,female,it,Machine Learning,2.21,2,karachi
+APP1633,27.0,male,computer science,Pandas,2.44,0,Karachi
+APP1634,27.0,Male,AI,Pandas,3.04,3,Islamabad
+APP1635,24.0,Female,DATA SCIENCE, SQL ,3.22,3,Hyderabad
+APP1636,27.0,Female,DATA SCIENCE, SQL ,2.49,2,Hyderabad
+APP1637,22.0,MALE,IT, SQL ,2.12,3, Lahore 
+APP1638,20.0,Female,IT,Power BI,2.78,0,hyderabad
+APP1639,24.0,female,ai,Excel,2.47,0,Karachi
+APP1640,28.0,FEMALE,ai,python,2.44,2,Islamabad
+APP1641,28.0,female,Artificial Intelligence, SQL ,3.92,0,Karachi
+APP1642,19.0,MALE,AI,Machine Learning,3.23,3,Hyderabad
+APP1643,29.0,female, AI ,Machine Learning,3.11,1,Karachi
+APP1644,26.0,FEMALE, AI , SQL ,2.83,3,Islamabad
+APP1645,27.0,male,IT,Pandas,2.86,1,hyderabad
+APP1646,27.0,MALE,IT, SQL ,3.08,2, Lahore 
+APP1647,29.0,male,IT,python,3.39,1,karachi
+APP1648,18.0,Male,it, SQL ,3.4,0,Karachi
+APP1649,23.0,male,Data Science,python,2.34,3,karachi
+APP1650,24.0,Male,ai,Machine Learning,3.0,1,Hyderabad
+APP1651,25.0,Male,it, SQL ,2.82,3, Lahore 
+APP1652,27.0,male,Computer Science,Power BI,-1.0,2, Lahore 
+APP1653,26.0,MALE, AI ,Data Analysis,3.26,2,Karachi
+APP1654,19.0,FEMALE,DATA SCIENCE,Power BI,3.07,0,hyderabad
+APP1655,28.0,female,ai,Machine Learning,2.23,2, Lahore 
+APP1656,27.0,female,computer science,python,3.21,1,Karachi
+APP1657,19.0,FEMALE,Computer Science,Power BI,2.23,2,Karachi
+APP1658,22.0,Male,ai,python,2.67,0,karachi
+APP1659,22.0,Male,it,Power BI,5.5,3, Lahore 
+APP1660,23.0,MALE,AI,Power BI,3.38,3,Karachi
+APP1661,20.0,Female,DATA SCIENCE,python,2.41,2,karachi
+APP1662,25.0,male,ai,Excel,2.78,1,Islamabad
+APP1663,18.0,Male,Data Science,Power BI,3.79,0,karachi
+APP1664,23.0,female,IT, SQL ,2.41,1,karachi
+APP1665,21.0,MALE,IT,Data Analysis,3.02,0,Karachi
+APP1666,18.0,male,DATA SCIENCE,Machine Learning,2.84,2,Hyderabad
+APP1667,24.0,MALE,it,Excel,2.04,0,Hyderabad
+APP1668,26.0,male,IT,python,3.59,0,hyderabad
+APP1669,21.0,male,ai,Excel,2.14,2,Hyderabad
+APP1670,21.0,FEMALE,computer science,Python,2.95,1,karachi
+APP1671,23.0,Male, AI ,Python,3.12,2,hyderabad
+APP1672,29.0,MALE, AI ,Power BI,3.26,0,Karachi
+APP1673,20.0,MALE,Computer Science,Power BI,3.38,2, Lahore 
+APP1674,29.0,FEMALE,Artificial Intelligence, SQL ,2.51,0,karachi
+APP1675,23.0,female,AI,Data Analysis,2.02,2,karachi
+APP1676,24.0,female,DATA SCIENCE,Machine Learning,3.45,3,hyderabad
+APP1677,28.0,Male,Computer Science,Excel,3.07,3,Karachi
+APP1678,27.0,Male,Artificial Intelligence,Python,3.67,2,Islamabad
+APP1679,27.0,Female,it,Power BI,3.64,1,karachi
+APP1680,150.0,FEMALE,Data Science,Pandas,3.69,0,Islamabad
+APP1681,24.0,female,Data Science,Pandas,2.97,3,Islamabad
+APP1682,20.0,male,AI,Machine Learning,2.67,1,Hyderabad
+APP1683,19.0,MALE,IT,Excel,3.58,0,Karachi
+APP1684,29.0,Male,ai,Power BI,2.9,3,Islamabad
+APP1685,27.0,MALE,Computer Science,Power BI,2.37,3,Karachi
+APP1686,21.0,MALE,Computer Science,Python,3.71,2,Hyderabad
+APP1687,29.0,Female,DATA SCIENCE,Python,3.77,0,Karachi
+APP1688,25.0,female,DATA SCIENCE,Power BI,2.93,1,karachi
+APP1689,26.0,Male,Data Science,python,2.15,1,Islamabad
+APP1690,24.0,MALE,Data Science,Power BI,2.78,1,Karachi
+APP1691,,Male,computer science,Machine Learning,3.61,0, Lahore 
+APP1692,20.0,male,computer science,Power BI,3.8,1,Karachi
+APP1693,29.0,Female,IT, SQL ,5.5,1,Islamabad
+APP1694,,male,computer science,Data Analysis,2.13,1,Hyderabad
+APP1695,29.0,Male,ai, SQL ,3.75,2,Hyderabad
+APP1696,,Male,ai, SQL ,2.78,2,Islamabad
+APP1697,,female,Computer Science,python,3.08,0,karachi
+APP1698,25.0,MALE, AI ,python,3.94,0,karachi
+APP1699,150.0,MALE,ai,Pandas,2.13,1,Hyderabad
+APP1700,23.0,male,Artificial Intelligence,Power BI,3.3,2,Hyderabad
+APP1701,22.0,Female,Data Science, SQL ,2.15,3,Islamabad
+APP1702,23.0,FEMALE,DATA SCIENCE,python,2.75,3,karachi
+APP1703,27.0,MALE,computer science,Python,3.61,1,Hyderabad
+APP1704,150.0,female,Computer Science,Power BI,2.87,1,karachi
+APP1705,22.0,male,AI,Machine Learning,3.99,2,Hyderabad
+APP1706,23.0,male,DATA SCIENCE,Data Analysis,3.12,2,Karachi
+APP1707,22.0,FEMALE,Artificial Intelligence,Excel,2.64,2, Lahore 
+APP1708,28.0,female,computer science,Power BI,2.44,0,hyderabad
+APP1709,29.0,Female,Artificial Intelligence,Excel,2.7,0,Karachi
+APP1710,22.0,female,Data Science, SQL ,,1,hyderabad
+APP1711,21.0,Female,Data Science,Data Analysis,2.14,0,Hyderabad
+APP1712,20.0,female,IT,Excel,2.74,2, Lahore 
+APP1713,20.0,female,Computer Science, SQL ,2.93,2, Lahore 
+APP1714,21.0,Male,DATA SCIENCE,Python,3.45,0,Hyderabad
+APP1715,26.0,male,it,Excel,3.31,3,Hyderabad
+APP1716,19.0,female,it,Data Analysis,3.42,1,karachi
+APP1717,26.0,FEMALE,DATA SCIENCE,Pandas,2.02,3,Hyderabad
+APP1718,18.0,female,AI,Power BI,2.44,1,Islamabad
+APP1719,18.0,MALE,Computer Science, SQL ,3.32,3,Hyderabad
+APP1720,22.0,male,Artificial Intelligence,Power BI,2.97,0,Islamabad
+APP1721,23.0,MALE,AI,Data Analysis,2.01,1,Hyderabad
+APP1722,23.0,male, AI ,python,3.61,1,karachi
+APP1723,20.0,MALE,DATA SCIENCE, SQL ,3.55,1,Islamabad
+APP1724,24.0,female,Artificial Intelligence,Excel,3.1,2,Karachi
+APP1725,26.0,female,it, SQL ,2.13,2,Islamabad
+APP1726,28.0,Male,ai,Power BI,3.53,3,karachi
+APP1727,29.0,FEMALE,IT,Python,3.17,0,hyderabad
+APP1728,27.0,MALE,it, SQL ,3.56,2,Islamabad
+APP1729,25.0,Female,Computer Science,Excel,3.5,1,Hyderabad
+APP1730,23.0,Male,Data Science,python,3.61,2,Hyderabad
+APP1731,29.0,MALE,ai,Pandas,3.04,0,hyderabad
+APP1732,25.0,MALE,IT,Machine Learning,2.28,2,karachi
+APP1733,29.0,Male,IT,Python,3.34,1, Lahore 
+APP1734,22.0,female, AI ,Pandas,3.24,3,Hyderabad
+APP1735,25.0,MALE, AI ,python,3.48,1,Karachi
+APP1736,27.0,female,computer science, SQL ,2.34,0,karachi
+APP1737,29.0,Male,it,Power BI,2.39,3,Islamabad
+APP1738,21.0,female,it,Data Analysis,3.78,2,Islamabad
+APP1739,27.0,male,it,Power BI,3.5,2,Karachi
+APP1740,25.0,Female,computer science,Pandas,3.82,2,Hyderabad
+APP1741,27.0,MALE,AI,Excel,3.52,3,karachi
+APP1742,29.0,FEMALE,IT,Power BI,3.19,1,Karachi
+APP1743,19.0,Female,ai,Python,3.31,3,Hyderabad
+APP1744,29.0,female,Computer Science,Power BI,3.78,3,karachi
+APP1745,29.0,MALE,IT,Excel,3.16,0,Islamabad
+APP1746,22.0,female, AI ,Machine Learning,3.26,3,karachi
+APP1747,26.0,male,Artificial Intelligence, SQL ,2.31,2,hyderabad
+APP1748,21.0,Male,Data Science,Data Analysis,2.95,1, Lahore 
+APP1749,28.0,MALE,computer science,Pandas,3.43,1,karachi
+APP1750,23.0,male,DATA SCIENCE, SQL ,2.54,1, Lahore 
+APP1751,18.0,male,Artificial Intelligence,Power BI,2.4,2,karachi
+APP1752,26.0,MALE,Computer Science,python,2.63,2, Lahore 
+APP1753,18.0,female,it, SQL ,2.48,2,hyderabad
+APP1754,22.0,FEMALE, AI ,Machine Learning,2.43,2,Islamabad
+APP1755,21.0,male, AI ,Power BI,2.85,2,Hyderabad
+APP1756,29.0,Female, AI ,Data Analysis,3.82,3, Lahore 
+APP1757,20.0,male,it,Excel,3.01,2,hyderabad
+APP1758,23.0,FEMALE,DATA SCIENCE,Machine Learning,2.38,2, Lahore 
+APP1759,19.0,female,computer science,Power BI,,2,Islamabad
+APP1760,20.0,female,Artificial Intelligence,Machine Learning,3.39,2, Lahore 
+APP1761,22.0,Female,it, SQL ,2.77,1,hyderabad
+APP1762,26.0,male,Computer Science,Data Analysis,3.64,2,hyderabad
+APP1763,,female,computer science,Excel,3.32,3,Karachi
+APP1764,27.0,FEMALE,Computer Science,Power BI,3.59,3,Islamabad
+APP1765,25.0,MALE,computer science,Python,2.54,3,Karachi
+APP1766,19.0,Male,DATA SCIENCE,Pandas,3.38,0,Islamabad
+APP1767,28.0,Male,Data Science,Excel,2.53,1, Lahore 
+APP1768,22.0,Male,Computer Science,Python,3.88,2,hyderabad
+APP1769,24.0,male,it,Machine Learning,3.27,0,Karachi
+APP1770,25.0,Female,computer science,python,2.65,2, Lahore 
+APP1771,18.0,female, AI ,Excel,2.54,0,hyderabad
+APP1772,23.0,MALE,IT,Machine Learning,2.38,0,Islamabad
+APP1773,18.0,FEMALE, AI ,Python,3.39,3,hyderabad
+APP1774,19.0,MALE,AI, SQL ,2.44,3, Lahore 
+APP1775,18.0,FEMALE,Data Science, SQL ,3.19,0,Karachi
+APP1776,28.0,male,Data Science,python,2.53,3,Karachi
+APP1777,22.0,Male, AI ,Pandas,3.32,0,hyderabad
+APP1778,27.0,male,Artificial Intelligence,Excel,3.63,1, Lahore 
+APP1779,26.0,Female,DATA SCIENCE,Excel,3.56,3,karachi
+APP1780,23.0,Female,Computer Science,Excel,3.52,3,Islamabad
+APP1781,28.0,FEMALE,it,Pandas,2.38,3,Islamabad
+APP1782,28.0,female,Data Science,Machine Learning,2.18,1, Lahore 
+APP1783,18.0,female, AI ,Data Analysis,3.4,0,karachi
+APP1784,18.0,FEMALE, AI ,Data Analysis,2.74,2,Karachi
+APP1785,19.0,Female,DATA SCIENCE,python,2.86,3,Hyderabad
+APP1786,26.0,Female,DATA SCIENCE,Excel,2.06,0,Hyderabad
+APP1787,20.0,Female,ai,Machine Learning,2.52,1, Lahore 
+APP1788,18.0,male,ai, SQL ,2.07,2,karachi
+APP1789,22.0,Female,Artificial Intelligence,Python,,3,karachi
+APP1790,24.0,MALE,Artificial Intelligence,Machine Learning,2.49,1,Islamabad
+APP1791,23.0,Male,AI,Pandas,3.11,1,Karachi
+APP1792,29.0,Female,Artificial Intelligence,Data Analysis,2.08,2,hyderabad
+APP1793,18.0,FEMALE,computer science,Data Analysis,3.33,0,karachi
+APP1794,22.0,Male,DATA SCIENCE, SQL ,2.65,3,hyderabad
+APP1795,22.0,male,it, SQL ,3.8,3,Hyderabad
+APP1796,23.0,FEMALE,computer science,Pandas,3.78,0,hyderabad
+APP1797,,Male,Computer Science,Python,2.65,0,Karachi
+APP1798,22.0,FEMALE, AI , SQL ,3.8,0,Karachi
+APP1799,24.0,male,Artificial Intelligence,python,3.99,2,hyderabad
+APP1800,22.0,MALE, AI ,Python,-1.0,2, Lahore 
+APP1801,22.0,male,Data Science, SQL ,3.69,3,karachi
+APP1802,22.0,male,AI,Power BI,2.5,2, Lahore 
+APP1803,27.0,FEMALE,Data Science,Machine Learning,,1,hyderabad
+APP1804,27.0,female,AI, SQL ,2.13,3,karachi
+APP1805,20.0,Female,ai,python,2.19,2,Islamabad
+APP1806,18.0,Female, AI ,Excel,4.0,0, Lahore 
+APP1807,22.0,MALE,AI, SQL ,2.65,1, Lahore 
+APP1808,26.0,MALE,IT,Data Analysis,3.5,0,hyderabad
+APP1809,18.0,Female,computer science,Data Analysis,3.61,3,Hyderabad
+APP1810,20.0,female,AI,Data Analysis,3.72,0,hyderabad
+APP1811,21.0,Female,AI,Excel,4.0,2, Lahore 
+APP1812,18.0,female,computer science,Data Analysis,2.48,2,karachi
+APP1813,18.0,MALE, AI ,Power BI,2.08,3,Hyderabad
+APP1814,25.0,Male, AI , SQL ,5.5,0,hyderabad
+APP1815,19.0,FEMALE,computer science,Pandas,2.26,3,hyderabad
+APP1816,29.0,MALE,Data Science,Data Analysis,2.04,0, Lahore 
+APP1817,25.0,MALE,IT,Python,2.72,1, Lahore 
+APP1818,24.0,male,it,Pandas,3.57,2,Islamabad
+APP1819,27.0,male,Computer Science,Excel,3.13,3,hyderabad
+APP1820,27.0,male,IT,Power BI,,1, Lahore 
+APP1821,19.0,FEMALE, AI ,Python,3.31,1,Karachi
+APP1822,23.0,male,it,Python,2.46,3,Hyderabad
+APP1823,23.0,female,ai,Python,2.03,3,Karachi
+APP1824,20.0,Female,Artificial Intelligence,Python,3.53,1,Hyderabad
+APP1825,28.0,Male,AI,Pandas,3.25,0,hyderabad
+APP1826,19.0,MALE,computer science,Pandas,3.52,1,Islamabad
+APP1827,29.0,female,computer science, SQL ,2.08,3, Lahore 
+APP1828,,Male,AI,Data Analysis,3.67,1, Lahore 
+APP1829,23.0,female,Artificial Intelligence,Machine Learning,3.24,0, Lahore 
+APP1830,29.0,female,Computer Science, SQL ,3.13,2,hyderabad
+APP1831,,MALE,Artificial Intelligence, SQL ,3.25,2,Hyderabad
+APP1832,28.0,Female,it,Power BI,3.73,1, Lahore 
+APP1833,26.0,male,Artificial Intelligence,Power BI,3.17,0,Karachi
+APP1834,18.0,FEMALE,it,Data Analysis,3.16,2, Lahore 
+APP1835,24.0,Female,Artificial Intelligence,Machine Learning,3.98,1,hyderabad
+APP1836,22.0,FEMALE,Computer Science,Power BI,3.51,1,Islamabad
+APP1837,22.0,MALE,Computer Science,Data Analysis,2.88,0,Karachi
+APP1838,19.0,MALE, AI ,Data Analysis,-1.0,3, Lahore 
+APP1839,28.0,MALE,AI,Pandas,2.78,1, Lahore 
+APP1840,,Male,Computer Science,python,2.46,3,karachi
+APP1841,24.0,FEMALE,it,Pandas,3.19,3,Hyderabad
+APP1842,23.0,Female,Computer Science,Machine Learning,3.86,2,Karachi
+APP1843,29.0,Female, AI ,Power BI,3.86,3,karachi
+APP1844,,female,computer science,Machine Learning,2.68,0,Islamabad
+APP1845,23.0,female,it, SQL ,3.06,2,Hyderabad
+APP1846,,female, AI , SQL ,2.42,2,Karachi
+APP1847,19.0,MALE,Data Science,Machine Learning,5.5,2, Lahore 
+APP1848,150.0,Female,Data Science,python,3.96,1,Karachi
+APP1849,28.0,FEMALE,ai,python,3.3,1, Lahore 
+APP1850,20.0,MALE,Artificial Intelligence,Pandas,3.61,3,Hyderabad
+APP1851,19.0,Male,AI,Machine Learning,3.43,2, Lahore 
+APP1852,21.0,female,DATA SCIENCE,Power BI,3.19,2,Islamabad
+APP1853,26.0,MALE,IT,Pandas,,0,hyderabad
+APP1854,23.0,MALE, AI ,Excel,2.91,3, Lahore 
+APP1855,18.0,Male,computer science,python,3.35,0,Islamabad
+APP1856,25.0,male,IT,Python,3.36,3,hyderabad
+APP1857,29.0,Female,computer science,Pandas,2.75,3,Hyderabad
+APP1858,24.0,FEMALE,IT, SQL ,3.88,1,Hyderabad
+APP1859,27.0,male, AI ,Pandas,2.33,1,Karachi
+APP1860,20.0,female,DATA SCIENCE,Machine Learning,3.0,0,Islamabad
+APP1861,18.0,MALE,IT,Python,3.38,3,Islamabad
+APP1862,22.0,Male, AI ,Machine Learning,3.39,2,karachi
+APP1863,21.0,Male,Computer Science,Data Analysis,3.3,1,karachi
+APP1864,27.0,Female,DATA SCIENCE, SQL ,2.55,2,hyderabad
+APP1865,25.0,male,it, SQL ,2.31,0,hyderabad
+APP1866,18.0,Female,computer science,python,3.27,1,karachi
+APP1867,27.0,MALE,Data Science,Pandas,3.2,1,hyderabad
+APP1868,18.0,Female,Artificial Intelligence,python,2.36,3, Lahore 
+APP1869,29.0,FEMALE,Data Science,Python,3.41,0,karachi
+APP1870,21.0,Male,DATA SCIENCE,Pandas,2.91,3,Islamabad
+APP1871,25.0,Male,it,Data Analysis,3.34,1, Lahore 
+APP1872,22.0,female,computer science,Machine Learning,3.67,0,hyderabad
+APP1873,19.0,female,it,Data Analysis,-1.0,1,Hyderabad
+APP1874,23.0,MALE,IT, SQL ,2.04,0,Karachi
+APP1875,22.0,FEMALE,computer science,Python,3.56,1,karachi
+APP1876,19.0,male,IT,Excel,3.22,2,Hyderabad
+APP1877,28.0,Female, AI ,Python,3.4,2,hyderabad
+APP1878,28.0,MALE,DATA SCIENCE,Power BI,3.68,3,Islamabad
+APP1879,28.0,female, AI ,Python,3.61,2,Karachi
+APP1880,20.0,Female,ai,Data Analysis,3.92,1,Hyderabad
+APP1881,26.0,female,it,Power BI,3.07,1,Karachi
+APP1882,,Female,IT,Power BI,2.98,2,karachi
+APP1883,24.0,male,Computer Science,Pandas,2.8,3,hyderabad
+APP1884,28.0,MALE, AI ,Pandas,2.31,2,Islamabad
+APP1885,23.0,Female,ai,Power BI,3.15,0,hyderabad
+APP1886,25.0,FEMALE,AI,Excel,2.55,0,Karachi
+APP1887,21.0,Male,Data Science,Pandas,,0,Hyderabad
+APP1888,25.0,FEMALE,computer science,Python,3.17,2,karachi
+APP1889,150.0,FEMALE,ai,Data Analysis,3.19,2,karachi
+APP1890,25.0,Male,DATA SCIENCE,Python,2.71,2,hyderabad
+APP1891,26.0,FEMALE, AI ,Excel,,0,Hyderabad
+APP1892,20.0,Female,DATA SCIENCE, SQL ,2.06,3,Hyderabad
+APP1893,20.0,Female,Data Science,python,,1,Karachi
+APP1894,28.0,Female,Computer Science,Data Analysis,2.17,2,hyderabad
+APP1895,19.0,Male,it,Pandas,3.21,3,hyderabad
+APP1896,27.0,FEMALE,it,Data Analysis,3.76,1, Lahore 
+APP1897,20.0,Male,DATA SCIENCE,Python,,1,hyderabad
+APP1898,20.0,Female,IT,python,3.32,1,karachi
+APP1899,22.0,FEMALE,Computer Science,Machine Learning,2.42,3,Karachi
+APP1900,22.0,FEMALE,it,Machine Learning,3.73,3,Hyderabad
+APP1901,19.0,female,Computer Science,Pandas,3.77,0,hyderabad
+APP1902,29.0,female,ai,Excel,2.39,3,Karachi
+APP1903,27.0,male,Computer Science,Machine Learning,3.47,3,hyderabad
+APP1904,23.0,MALE,Artificial Intelligence,Data Analysis,2.57,3,Hyderabad
+APP1905,22.0,female,Data Science,Machine Learning,3.61,1,Islamabad
+APP1906,23.0,Male,it, SQL ,3.99,2,Hyderabad
+APP1907,18.0,female,Computer Science, SQL ,2.06,0,Hyderabad
+APP1908,22.0,male,DATA SCIENCE,Pandas,3.79,2,Hyderabad
+APP1909,26.0,FEMALE,AI, SQL ,3.25,2,hyderabad
+APP1910,29.0,male,Artificial Intelligence,Machine Learning,3.95,3, Lahore 
+APP1911,27.0,FEMALE,Artificial Intelligence,Excel,2.93,0,Hyderabad
+APP1912,19.0,FEMALE,IT,Power BI,3.69,2,karachi
+APP1913,18.0,MALE,Computer Science,Power BI,2.12,2,karachi
+APP1914,27.0,female,IT,Pandas,2.67,0,Karachi
+APP1915,28.0,Male,IT,python,,3, Lahore 
+APP1916,26.0,Male,AI,Power BI,3.95,2,Karachi
+APP1917,,Female,ai,Power BI,3.63,1,karachi
+APP1918,26.0,FEMALE,Computer Science, SQL ,3.71,2,karachi
+APP1919,26.0,Male, AI , SQL ,3.88,1,Islamabad
+APP1920,23.0,MALE,it,Machine Learning,2.17,3,Hyderabad
+APP1921,25.0,FEMALE,IT,Pandas,2.77,2,karachi
+APP1922,28.0,MALE,Data Science,python,2.14,0,hyderabad
+APP1923,18.0,Male,computer science,Pandas,2.42,0,hyderabad
+APP1924,27.0,Male,Data Science,Python,2.46,2,Karachi
+APP1925,21.0,Female,AI,Data Analysis,2.94,3,Karachi
+APP1926,18.0,Male,AI,python,2.54,3,Hyderabad
+APP1927,25.0,FEMALE,DATA SCIENCE,python,2.2,0,Hyderabad
+APP1928,18.0,FEMALE,ai,Excel,2.33,2,Islamabad
+APP1929,20.0,FEMALE,it,Pandas,2.29,3, Lahore 
+APP1930,21.0,Female,IT,Machine Learning,3.95,0,Karachi
+APP1931,25.0,Female,Data Science,Excel,3.52,1,Hyderabad
+APP1932,23.0,Male,computer science,python,3.94,2,Karachi
+APP1933,27.0,male,AI,python,,1,Hyderabad
+APP1934,,male,AI,python,2.56,1,karachi
+APP1935,24.0,Female,ai,Power BI,3.6,3,Karachi
+APP1936,25.0,Male,computer science,Pandas,2.65,3,karachi
+APP1937,19.0,male,computer science,Data Analysis,2.6,3,Karachi
+APP1938,27.0,Male,ai,Data Analysis,2.47,2, Lahore 
+APP1939,28.0,Male,AI,Excel,2.26,1,Islamabad
+APP1940,25.0,Male,it,python,5.5,2,hyderabad
+APP1941,20.0,female,Computer Science,Data Analysis,2.71,3,hyderabad
+APP1942,24.0,FEMALE,Computer Science, SQL ,3.35,1,hyderabad
+APP1943,20.0,Male,ai,Pandas,2.13,2,karachi
+APP1944,24.0,female,computer science,Data Analysis,2.42,2,Hyderabad
+APP1945,28.0,Female,IT,Machine Learning,3.62,0,hyderabad
+APP1946,29.0,male,ai,Pandas,2.29,2, Lahore 
+APP1947,19.0,FEMALE,it,Machine Learning,2.69,3,hyderabad
+APP1948,27.0,male,ai,Data Analysis,3.73,2,Karachi
+APP1949,23.0,FEMALE,Artificial Intelligence, SQL ,,1,karachi
+APP1950,20.0,male,Data Science,Machine Learning,2.17,2,Karachi
+APP1951,,FEMALE,computer science,Power BI,2.97,0,Karachi
+APP1952,26.0,male,DATA SCIENCE,Data Analysis,2.6,1,Karachi
+APP1953,24.0,male,DATA SCIENCE,Power BI,3.13,1,Islamabad
+APP1954,22.0,male,computer science,Data Analysis,3.61,0,Islamabad
+APP1955,29.0,male,it,Python,2.27,3,Hyderabad
+APP1956,27.0,Female,Artificial Intelligence,Python,3.16,1,karachi
+APP1957,24.0,Male,Artificial Intelligence,Python,3.01,3, Lahore 
+APP1958,26.0,MALE,AI,Machine Learning,2.29,1, Lahore 
+APP1959,18.0,female,Data Science,Power BI,3.25,1, Lahore 
+APP1960,24.0,MALE,Computer Science,Power BI,2.55,3,Karachi
+APP1961,,MALE, AI ,Power BI,2.98,1,Islamabad
+APP1962,27.0,FEMALE,it, SQL ,2.16,3,karachi
+APP1963,29.0,Male, AI ,Power BI,,0,Karachi
+APP1964,26.0,FEMALE, AI , SQL ,2.61,3,Islamabad
+APP1965,18.0,Male,computer science,Python,3.64,0,Islamabad
+APP1966,21.0,Male,DATA SCIENCE,Python,2.11,1,hyderabad
+APP1967,,male,DATA SCIENCE,Machine Learning,2.84,3,hyderabad
+APP1968,21.0,Female,Computer Science,Data Analysis,2.92,1,karachi
+APP1969,27.0,male,computer science,Python,3.45,3,karachi
+APP1970,20.0,Female, AI ,Data Analysis,3.15,0,karachi
+APP1971,26.0,FEMALE,IT,Data Analysis,3.33,0,Karachi
+APP1972,19.0,Female,DATA SCIENCE,Pandas,3.55,3,Hyderabad
+APP1973,21.0,FEMALE,it,Machine Learning,3.72,0,karachi
+APP1974,23.0,MALE,it,python,2.63,1,hyderabad
+APP1975,19.0,MALE,AI,python,3.08,1,Hyderabad
+APP1976,25.0,Female,ai,Excel,3.68,2,Karachi
+APP1977,25.0,Female,IT,Pandas,3.98,0,Hyderabad
+APP1978,18.0,FEMALE,DATA SCIENCE,Machine Learning,3.78,1, Lahore 
+APP1979,29.0,male,Artificial Intelligence,Excel,2.74,3,Hyderabad
+APP1980,20.0,FEMALE,DATA SCIENCE,Excel,2.39,0,karachi
+APP1981,27.0,male,AI,Pandas,2.98,1,Karachi
+APP1982,,MALE,it,python,3.48,0,karachi
+APP1983,22.0,Male, AI ,Machine Learning,2.99,3,hyderabad
+APP1984,,Female,Artificial Intelligence,python,2.97,1, Lahore 
+APP1985,21.0,male,computer science,Excel,,2,hyderabad
+APP1986,27.0,FEMALE,Data Science,Machine Learning,2.72,2,karachi
+APP1987,19.0,MALE, AI ,Excel,3.72,0,karachi
+APP1988,150.0,male,Data Science,Power BI,2.81,3,karachi
+APP1989,,FEMALE,IT,Pandas,2.66,1,Islamabad
+APP1990,28.0,Female,ai,Data Analysis,2.91,3, Lahore 
+APP1991,23.0,Female,Artificial Intelligence,Machine Learning,3.52,1,karachi
+APP1992,22.0,female,Computer Science,Machine Learning,2.25,0,karachi
+APP1993,26.0,Male,Artificial Intelligence,Data Analysis,2.39,1,hyderabad
+APP1994,18.0,female,DATA SCIENCE,Excel,3.9,3,hyderabad
+APP1995,22.0,MALE,it,Power BI,2.35,3,karachi
+APP1996,23.0,male,DATA SCIENCE, SQL ,3.14,0,Karachi
+APP1997,22.0,MALE,DATA SCIENCE,Data Analysis,3.16,3,Islamabad
+APP1998,23.0,FEMALE,IT,Pandas,2.98,1,hyderabad
+APP1999,23.0,Female, AI ,python,3.29,0,Karachi
+APP2000,24.0,female,Computer Science,Excel,2.46,1,Islamabad
+APP1522,27.0,Female, AI , SQL ,2.5,2,hyderabad
+APP1738,21.0,female,it,Data Analysis,3.78,2,Islamabad
+APP1741,27.0,MALE,AI,Excel,3.52,3,karachi
+APP1661,20.0,Female,DATA SCIENCE,python,2.41,2,karachi
+APP1412,25.0,female,computer science,python,3.35,3,Hyderabad
+APP1679,27.0,Female,it,Power BI,3.64,1,karachi
+APP1627,21.0,Female,it,Excel,2.04,2, Lahore 
+APP1514,23.0,female,AI, SQL ,3.28,2,Hyderabad
+APP1860,20.0,female,DATA SCIENCE,Machine Learning,3.0,0,Islamabad
+APP1137,28.0,MALE,ai,Data Analysis,3.92,3,Islamabad
+APP1812,18.0,female,computer science,Data Analysis,2.48,2,karachi
+APP1077,21.0,Female,ai,python,2.4,1, Lahore 
+APP1637,22.0,MALE,IT, SQL ,2.12,3, Lahore 
+APP1974,23.0,MALE,it,python,2.63,1,hyderabad
+APP1939,28.0,Male,AI,Excel,2.26,1,Islamabad
+APP1900,22.0,FEMALE,it,Machine Learning,3.73,3,Hyderabad
+APP1281,24.0,MALE,it,Data Analysis,2.41,1,Islamabad
+APP1884,28.0,MALE, AI ,Pandas,2.31,2,Islamabad
+APP1762,26.0,male,Computer Science,Data Analysis,3.64,2,hyderabad
+APP1320,26.0,Male,Data Science,Data Analysis,3.48,2,hyderabad
